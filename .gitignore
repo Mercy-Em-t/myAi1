@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.env
+.venv
+venv/
+env/
+.idea/
+.vscode/
+*.DS_Store
+
+# Generated images and user-uploaded data (large binary files)
+data/users/*/images/
+outputs/images/*.png
+outputs/images/*.jpg
+outputs/images/*.jpeg
+outputs/images/*.webp
+
+# HuggingFace model cache
+.cache/
+*.safetensors
+*.bin
